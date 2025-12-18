@@ -1,0 +1,8 @@
+{
+  "name": "AI Ads",
+  "description": "An AI-powered video advertisement generator for small businesses, creating cinematic ads with multi-language voiceovers using Gemini Veo and TTS.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
